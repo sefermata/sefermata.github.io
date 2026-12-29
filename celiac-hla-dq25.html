@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Do gluten peptides explain which grains are toxic in celiac disease? · Sarah Foster</title>
+  <title>Do gluten peptides explain which grains are toxic in celiac disease? | Sarah Foster</title>
   <meta name="description" content="An independent research project modeling gluten epitopes and matched control peptides in the HLA-DQ2.5 groove to test whether predicted binding explains which cereals trigger celiac disease.">
   <link rel="canonical" href="https://sefermata.github.io/celiac-hla-dq25.html">
   <meta property="og:type" content="article">
@@ -34,9 +34,10 @@
   <main id="main" class="wrap">
     <article>
       <header class="hero">
-        <p class="eyebrow">Independent research · Started September 2026 · In progress</p>
+        <p class="eyebrow">Independent research | Started September 2026 | In progress</p>
         <h1 class="page-title">Do gluten peptides explain which grains are toxic in celiac disease?</h1>
-        <p class="lede">Wheat, barley and rye trigger celiac disease. Rice, corn and millet don’t. That pattern was learned from decades of patient experience. I’m asking whether it can be explained from the molecules alone.</p>
+        <p class="lede">Wheat, barley and rye trigger celiac disease. Rice, corn and millet don’t. That pattern was learned from decades of patient experience. I’m asking whether it can be explained from the molecules alone.
+          <p class="note">I’m developing this project with Claude Code, which writes most of the code.</p></p>
         <ul class="card-links">
           <li><a href="https://github.com/sefermata/grains">Code and data on GitHub</a></li>
           <li><a href="#validation">Jump to the validation result</a></li>
@@ -59,7 +60,7 @@
         <h2 class="section-label" id="question-h">The question</h2>
         <p>For each peptide, I build a 3D model of it in the groove, score how well it fits, and compare peptides from toxic grains with matched peptides from safe ones. Two things make this a good question:</p>
         <ul>
-          <li><strong>It can fail.</strong> If binding doesn’t separate toxic grains from safe ones, that’s a real finding. It would mean safety is decided at a different step, such as digestion or deamidation.</li>
+         <li><strong>It can fail.</strong> If binding doesn’t separate toxic grains from safe ones, that’s worth knowing too. Safety may be decided at a different step, such as digestion or deamidation, or the scoring may not be sensitive enough to see the difference.</li>
           <li><strong>The answer is checkable.</strong> Which grains are toxic is already known, so there’s a ground truth to grade against. That’s rare in computational work.</li>
         </ul>
       </section>
@@ -187,16 +188,14 @@
           <dt>Data</dt>
           <dd>RCSB PDB (1S9V, 4OZI), UniProt, the Immune Epitope Database, and Sollid et al., “Nomenclature and listing of celiac disease relevant gluten T-cell epitopes restricted by HLA-DQ molecules,” <em>Immunogenetics</em> (2012)</dd>
         </dl>
-        <p class="note">I develop this project with Claude Code as a coding assistant.</p>
-        <p>The same data also powers a <a href="index.html#projects">teaching module and a PostgreSQL database</a> I built.</p>
-      </section>
+<p>The same data also powers a <a href="index.html#projects">teaching module and a PostgreSQL database</a>, both developed with AI tools.</p>      </section>
     </article>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
       <p><a href="index.html">← Back to the home page</a></p>
-      <p>© 2026 Sarah Foster · Last updated December 2026</p>
+      <p>© 2026 Sarah Foster | Last updated December 2026</p>
     </div>
   </footer>
 </body>
