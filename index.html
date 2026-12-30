@@ -21,7 +21,6 @@
       <a class="site-name" href="index.html">Sarah Foster</a>
       <nav class="site-nav" aria-label="Main">
         <ul>
-          <li><a href="#research">Research</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -37,7 +36,7 @@
       <h1 id="name">Sarah Foster <span class="pronouns">(they/she)</span></h1>
       <p class="tagline">I use data science to better understand chronic illness.</p>
       <ul class="actions">
-        <li><a class="button primary" href="celiac-hla-dq25.html">Read about my research</a></li>
+        <li><a class="button primary" href="#projects">See my projects</a></li>
         <li><a class="button" href="files/Sarah_Foster_Resume.pdf">Résumé (PDF)</a></li>
         <li><a class="button" href="https://github.com/sefermata">GitHub</a></li>
       </ul>
@@ -51,64 +50,20 @@
 <p>Now I study biology and computer science in the Bay Area, training to become a computational biologist researching immunology. I want to understand autoimmune diseases, the gut microbiome, and the gut-brain axis in a way that improves the lives of patients like me. I’m also interested in how AI is being used in biomedical research, and I want to help make sure it’s developed and used safely.</p>
     </section>
 
-    <section id="research" aria-labelledby="research-h">
-      <h2 class="section-label" id="research-h">Research</h2>
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 class="section-label" id="projects-h">Projects</h2>
 
-      <article class="card featured">
+      <article class="card">
         <p class="eyebrow">Independent research | Sept 2026 – present | In progress</p>
-        <h3><a href="celiac-hla-dq25.html">Do gluten peptides explain which grains are toxic in celiac disease?</a></h3>
+        <h3>Do gluten peptides explain which grains are toxic in celiac disease?</h3>
         <p>In celiac disease, fragments of gluten bind HLA-DQ2.5, an immune molecule that presents them to T cells. Wheat, barley and rye trigger the disease; rice, corn and millet don’t. I’m modeling 17 known gluten epitopes and 51 matched control peptides inside the HLA-DQ2.5 groove, then testing whether predicted binding separates the toxic grains from the safe ones.</p>
-        <p>Before modeling anything new, I checked the pipeline against a structure that has already been solved experimentally:</p>
-
-        <figure class="chart" aria-labelledby="ruler-title" aria-describedby="ruler-note">
-          <p class="chart-title" id="ruler-title">How close is the model to the real structure?</p>
-          <p class="chart-sub">Core RMSD to the 1S9V crystal structure, in ångströms (Å). Lower is closer.</p>
-          <ul class="chart-legend">
-            <li><span class="key key-context" aria-hidden="true"></span>Crystal vs. crystal: the yardstick</li>
-            <li><span class="key key-series" aria-hidden="true"></span>Model vs. crystal</li>
-          </ul>
-          <ol class="ruler">
-            <li class="ruler-row is-context is-narrow" style="--lo:0.244; --hi:0.244" title="Two copies of the complex inside the same 1S9V crystal: 0.24 Å. The measurement noise floor.">
-              <span class="ruler-label">Same crystal, two copies</span>
-              <span class="ruler-track" aria-hidden="true"><span class="ruler-range"></span></span>
-              <span class="ruler-value">0.24 Å</span>
-            </li>
-            <li class="ruler-row" style="--lo:0.586; --hi:0.729" title="Five AlphaFold Server models compared with both copies in the 1S9V crystal: 0.59–0.73 Å.">
-              <span class="ruler-label">AlphaFold Server model</span>
-              <span class="ruler-track" aria-hidden="true"><span class="ruler-range"></span></span>
-              <span class="ruler-value">0.59–0.73 Å</span>
-            </li>
-            <li class="ruler-row is-narrow" style="--lo:0.68; --hi:0.69" title="Twenty PANDORA models built with every template containing this peptide’s core withheld: 0.68–0.69 Å.">
-              <span class="ruler-label">PANDORA model (blind)</span>
-              <span class="ruler-track" aria-hidden="true"><span class="ruler-range"></span></span>
-              <span class="ruler-value">0.68–0.69 Å</span>
-            </li>
-            <li class="ruler-row is-context" style="--lo:0.909; --hi:1.163" title="Two independently solved crystal structures, 1S9V and 4OZI: 0.91–1.16 Å.">
-              <span class="ruler-label">Two independent crystals</span>
-              <span class="ruler-track" aria-hidden="true"><span class="ruler-range"></span></span>
-              <span class="ruler-value">0.91–1.16 Å</span>
-            </li>
-          </ol>
-          <div class="ruler-axis" aria-hidden="true">
-            <span></span>
-            <span class="ruler-ticks"><span style="--t:0">0</span><span style="--t:0.25">0.25</span><span style="--t:0.5">0.5</span><span style="--t:0.75">0.75</span><span style="--t:1">1.0</span><span style="--t:1.25">1.25</span></span>
-            <span></span>
-          </div>
-          <figcaption id="ruler-note">Both models land closer to the crystal than two independently solved crystals are to each other. The peptide is the gluten epitope <span class="seq">LQPFPQPELPY</span>.</figcaption>
-        </figure>
-
         <ul class="tags">
           <li>Python</li><li>Biopython</li><li>AlphaFold Server</li><li>PANDORA</li><li>PRODIGY</li><li>IEDB</li><li>pytest</li>
         </ul>
         <ul class="card-links">
-          <li><a href="celiac-hla-dq25.html">Read the project write-up →</a></li>
           <li><a href="https://github.com/sefermata/grains">Code on GitHub</a></li>
         </ul>
       </article>
-    </section>
-
-    <section id="projects" aria-labelledby="projects-h">
-      <h2 class="section-label" id="projects-h">Projects</h2>
 
       <article class="card">
         <p class="eyebrow">Teaching module | Sierra College | 2026</p>
@@ -125,7 +80,7 @@
       <article class="card">
         <p class="eyebrow">Database course final project | Fall 2026</p>
         <h3>Epitope Provenance Database</h3>
-        <p>A 16-table PostgreSQL database built using AI coding tools for my research data: grains, gluten epitopes, the papers they come from, and the structure comparisons. Auditing the original CSV files showed four kinds of silent error: citations pointing to the wrong papers, a row that contradicted itself, flanking sequences that didn’t match their source genes, and a measurement off by a factor of sixty. Each one is now a database constraint that rejects the bad row when it’s inserted.</p>
+        <p>A 16-table PostgreSQL database for my gluten research data that I built using Claude Code. I reviewed four of the source files by hand, mapped the fields they share, and identified entries to clean up. When I couldn't trace where certain numbers or information came from, I asked for the source. This led to several corrections that ended up becoming constraints in the database to catch similar errors.</p>
         <ul class="tags">
           <li>PostgreSQL</li><li>SQL</li><li>data modeling</li><li>data validation</li>
         </ul>

@@ -6,8 +6,7 @@ Plain HTML and CSS with no build step and no dependencies.
 
 | File | What it is |
 |---|---|
-| `index.html` | Home page: about, research, projects, experience, contact |
-| `celiac-hla-dq25.html` | Write-up of the celiac / HLA-DQ2.5 research project |
+| `index.html` | Home page: about, projects, experience, contact |
 | `404.html` | "Page not found" page that GitHub Pages serves for broken links |
 | `assets/css/style.css` | All styling, with light and dark mode |
 | `assets/img/` | Figures copied from the [grains](https://github.com/sefermata/grains) repo |
